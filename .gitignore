@@ -1,0 +1,17 @@
+**/.DS_Store
+**/*.gz
+**/.ipynb_checkpoints
+**/*.pptx
+**/.Rhistory
+**/*.Rproj*
+.virtual_documents/
+**/*.zip
+**/*.fcs
+**/*.wsp
+**/*.RDS
+**/*.rds
+**/*.Rds
+**/*.RData
+.Rproj.user/*
+.Rhistory
+.Rproj.user
