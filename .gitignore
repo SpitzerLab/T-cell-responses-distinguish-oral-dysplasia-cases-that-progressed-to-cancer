@@ -15,3 +15,20 @@
 .Rproj.user/*
 .Rhistory
 .Rproj.user
+
+# Local notebook and R session files
+.DS_Store
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Ruserdata
+
+# Generated figures and data exports
+*.pdf
+*.csv
+
+# Analysis data objects
+*.rds
+*.RDS
+*.h5
+*.h5ad
