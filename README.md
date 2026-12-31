@@ -1,7 +1,7 @@
 # T cell responses distinguish oral dysplasia cases that progressed to cancer
 
 https://www.nature.com/articles/s41586-026-11460-0
-DOI: https://doi.org/10.1038/s41586-026-11460-0
+DOI: 10.1038/s41586-026-11460-0
 
 This repo contains the code needed to reproduce the source data and figures for the manuscript.
 
@@ -25,4 +25,4 @@ shift of the CXCL13+ CD8+ T cells from the epithelium to the underlying stroma. 
 results provide evidence that interferon-γ-driven immune signatures are detectable
 early and distinguish progressing oral lesions.
 
-Questions please email: zach.stensland@ucsf.edu
+Questions please email: zach.stensland@ucsf.edu or jingya.qiu@gladstone.ucsf.edu
